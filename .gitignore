@@ -1,0 +1,6 @@
+# General Files
+.DS_Store
+.env
+# C Project Files
+build
+out
