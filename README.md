@@ -6,14 +6,19 @@ This is a CLI which allows you to input commands to control a motor on an arbitr
 
 **help**
 Displays a version of this manual
+
 **status**
 Shows the current status of the motor control program
+
 **stop**
 Stops any current movement of the motor
+
 **quit**
 Shuts down the program and turns off the computer
+
 **move**
 Moves the motor in a given direction a specified amount of degrees. Example: ``move right 25`` or ``move left 90``
+
 **speed**
 Changes the speed of the motor, accepts a number from 1-100. Example: ``speed 25`` or ``speed 100``
 
