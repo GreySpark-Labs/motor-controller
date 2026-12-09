@@ -26,6 +26,7 @@ Changes the speed of the motor, accepts a number from 1-100. Example: ``speed 25
 
 🖥️ Bare Metal
 https://bin.greyspark.dev/motor.elf
+
 🐧 Linux
 https://bin.greyspark.dev/motor.bin
 
